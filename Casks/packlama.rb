@@ -1,6 +1,6 @@
 cask "packlama" do
-  version "0.6.7"
-  sha256 "7cf4214d287302a4aebe8baaacf39692491ccff8154be2db600946cb7b2b7b70"
+  version "0.6.8"
+  sha256 "7aeb10e665edea9f701cbe241fa53452df6edc0a4d02eb4e0eae45bad0fcc8f3"
 
   url "https://github.com/florianPat/colima-ui/releases/download/v#{version}/ColimaUI_#{version}_aarch64.dmg"
   name "Packlama"
